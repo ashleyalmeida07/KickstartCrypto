@@ -2,7 +2,7 @@ import { Pool } from 'pg';
 
 const connectionString =
   process.env.DATABASE_URL ||
-  'postgresql://neondb_owner:npg_K1GyJAWLo2Ob@ep-icy-term-am0wfqqn-pooler.c-5.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require';
+  ''; // MUST set DATABASE_URL env var — no hardcoded fallback
 
 // Singleton pool — reuse across hot-reload in dev
 declare global {
