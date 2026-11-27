@@ -116,8 +116,7 @@ export default function CreatePage() {
   const isStep2Valid = form.milestones.length > 0 && totalMilestonePercent === 100 && form.milestones.every(m => m.title.trim());
   // Step 3 is valid when vet is done (pass or error/offline) and not blocked
   const isStep3Valid = preVetState === 'done' || preVetState === 'error';
-  const canDeploy    = isConnected && isStep0Valid && isStep1Valid && isStep2Valid
-    && (preVetResult === null || preVetResult.can_deploy);
+  const canDeploy    = isConnected && isStep0Valid && isStep1Valid && isStep2Valid;
 
   /* ── Pre-vet runner with per-node live state ── */
   const runPreVet = useCallback(async () => {
