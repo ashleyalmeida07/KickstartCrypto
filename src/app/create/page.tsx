@@ -132,7 +132,7 @@ export default function CreatePage() {
     });
 
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 12000);
+    const timeoutId = setTimeout(() => controller.abort(), 30000);
 
     try {
       // Simulate staggered progression for score node
@@ -652,7 +652,7 @@ export default function CreatePage() {
                     <div className="mt-4 flex items-center justify-between p-3 bg-zinc-50 border border-zinc-200 rounded-xl text-xs text-zinc-500">
                       <div className="flex items-center gap-2">
                         <Loader2 className="w-3.5 h-3.5 animate-spin text-zinc-900" />
-                        <span>Running AI risk analysis… (~5–10s)</span>
+                        <span>Running AI risk analysis… (~10–25s)</span>
                       </div>
                       <button
                         type="button"
